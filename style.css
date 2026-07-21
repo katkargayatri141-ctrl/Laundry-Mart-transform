@@ -1,0 +1,180 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#fff;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+}
+
+.logo h2{
+    font-size:32px;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:35px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#333;
+    font-weight:bold;
+}
+
+.right{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.username{
+    background:#eef8ff;
+    color:#2da9ff;
+    padding:10px 20px;
+    border-radius:15px;
+    font-weight:bold;
+}
+
+.menu-btn{
+    display:none;
+    background:none;
+    border:none;
+    font-size:34px;
+    cursor:pointer;
+}
+
+
+.mobile-menu{
+    position:fixed;
+    top:0;
+    right:-250px;
+    width:220px;
+    height:100vh;
+    background:white;
+    box-shadow:-5px 0 10px rgba(0,0,0,.2);
+    transition:.4s;
+    display:flex;
+    flex-direction:column;
+    padding-top:80px;
+}
+
+.mobile-menu a{
+    text-decoration:none;
+    color:#333;
+    padding:18px 25px;
+    border-bottom:1px solid #eee;
+}
+
+.mobile-menu.show{
+    right:0;
+}
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:60px;
+}
+
+.content{
+    flex:1;
+}
+
+.content h1{
+    font-size:55px;
+    line-height:1.2;
+}
+
+.content span{
+    color:#2da9ff;
+}
+
+.content p{
+    margin:25px 0;
+    color:#666;
+    font-size:18px;
+    max-width:500px;
+}
+
+.content button{
+    background:#2da9ff;
+    color:white;
+    border:none;
+    padding:18px 35px;
+    border-radius:35px;
+    font-size:18px;
+    cursor:pointer;
+    transition:all 0.4s ease;
+}
+
+.content button:hover{
+    transform:scale(1.1) rotate(5deg);
+    background:#1b8de3;
+    color:#fff;
+    box-shadow:0 15px 25px rgba(45,169,255,0.5);
+}
+
+
+.image{
+    flex:1;
+    text-align:center;
+}
+
+.image img{
+    width:90%;
+    max-width:550px;
+}
+
+@media(max-width:768px){
+
+    nav{
+        padding:20px;
+    }
+
+    .nav-links{
+        display:none;
+    }
+
+    .username{
+        display:none;
+    }
+
+    .menu-btn{
+        display:block;
+    }
+
+    .hero{
+        flex-direction:column-reverse;
+        text-align:center;
+        padding:30px 20px;
+    }
+
+    .content{
+        margin-top:30px;
+    }
+
+    .content h1{
+        font-size:36px;
+    }
+
+    .content p{
+        margin:20px auto;
+        font-size:16px;
+    }
+
+    .image img{
+        width:100%;
+    }
+
+}
